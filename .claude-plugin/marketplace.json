@@ -1,0 +1,21 @@
+{
+  "name": "julienbreux-skills",
+  "owner": {
+    "name": "Julien Breux"
+  },
+  "metadata": {
+    "description": "Personal Agent Skills by Julien Breux.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "julienbreux-skills",
+      "description": "Julien Breux's personal skills collection.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/short"
+      ]
+    }
+  ]
+}
